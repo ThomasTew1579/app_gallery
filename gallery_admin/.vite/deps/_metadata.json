@@ -1,0 +1,15 @@
+{
+  "hash": "161b84a9",
+  "configHash": "8016acb7",
+  "lockfileHash": "de8922a8",
+  "browserHash": "7297ef25",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "df64bd5f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
